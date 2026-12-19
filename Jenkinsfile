@@ -53,7 +53,7 @@ pipeline {
                     sh '''
                     set -e
                     set +x
-
+                    rm -rf gitops
                     git clone ${GITOPS_REPO} gitops
 
                     cd gitops
